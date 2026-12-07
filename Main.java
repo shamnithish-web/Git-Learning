@@ -4,5 +4,6 @@ public class Main {
         System.out.println("Chumma testing!");
         System.out.println("Chumma testing 2!");
         System.out.println("Edited on github repo!");
+        System.out.println("Testing fetch!");
     }
 }
