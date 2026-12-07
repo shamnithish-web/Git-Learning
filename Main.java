@@ -3,5 +3,6 @@ public class Main {
         System.out.println("Hello GitHub!");
         System.out.println("Chumma testing!");
         System.out.println("Chumma testing 2!");
+        System.out.println("Edited on github repo!");
     }
 }
